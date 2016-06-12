@@ -17,3 +17,19 @@ mkdir server
 cd server
 ```
 > Nos posicionamos.
+
+Instalamos el typing
+```
+sudo npm install --global typings
+
+``` 
+instalamos express 
+```
+sudo npm install --global express
+```
+Ponemos los tipos de datos
+
+```
+typings init -y
+typings install express --global --save
+``` 
